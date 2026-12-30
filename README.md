@@ -38,17 +38,20 @@
 ### Selected Work
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/work-light.png">
-    <img alt="Selected Work — RAYA Studio, Salixo Jaw, Mada, Pezhvak, Minerva, Blito" src="assets/work-dark.png" width="100%">
-  </picture>
+  <a href="https://github.com/shahinzam101/RAYA-Studio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/work-light.png">
+      <img alt="Selected Work — RAYA Studio, Salixo Jaw, Mada, Pezhvak, Minerva, Blito" src="assets/work-dark.png" width="100%">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
   <sub>
-    <strong>Public code:</strong>
-    &nbsp;<a href="https://github.com/minerva-team/minerva">Minerva</a>
+    <strong>Public repos:</strong>
+    &nbsp;<a href="https://github.com/shahinzam101/RAYA-Studio"><strong>RAYA Studio (v0.19.2)</strong></a>
+    &nbsp;·&nbsp;<a href="https://github.com/minerva-team/minerva">Minerva</a>
     &nbsp;·&nbsp;<a href="https://github.com/lachiincompany/blito-backend">Blito</a>
     &nbsp;·&nbsp;<a href="https://github.com/shahinzam101/trade-portfolio">trade-portfolio</a>
     &nbsp;·&nbsp;<a href="https://github.com/shahinzam101/elrond-backend">elrond-backend</a>
@@ -82,7 +85,7 @@
 
 <p align="center">
   <sub>
-    <strong>Dec 2026 snapshot:</strong> 394 contributions (12 mo) &nbsp;·&nbsp; Building since 2023 &nbsp;·&nbsp;
+    <strong>Dec 2026 snapshot:</strong> 394 contributions (12 mo) &nbsp;·&nbsp; 8 public repos &nbsp;·&nbsp; Building since 2023 &nbsp;·&nbsp;
     Also exploring industrial vision (Conveyor Belt Damage Detection) at <a href="https://github.com/ZirakAfzar">ZirakAfzar</a>
   </sub>
 </p>
