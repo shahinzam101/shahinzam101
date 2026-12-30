@@ -71,5 +71,5 @@
 
 <div align="center">
   <br>
-  [![Say Hello](https://img.shields.io/badge/Contact-shahinzam1402%40gmail.com-356CE2?style=flat-square&logo=gmail&logoColor=white)](mailto:shahinzam1402@gmail.com)
+  <a href="mailto:shahinzam1402@gmail.com"><img src="https://img.shields.io/badge/Contact-shahinzam1402%40gmail.com-356CE2?style=flat-square&logo=gmail&logoColor=white" alt="Contact Shahin Zamani"></a>
 </div>
