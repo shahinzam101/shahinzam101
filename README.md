@@ -41,7 +41,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/work-light.png">
-    <img alt="Selected Work — RAYA Studio, Salixo Jaw, Mada, Hamso, Pezhvak, Minerva" src="assets/work-dark.png" width="100%">
+    <img alt="Selected Work — RAYA Studio, Salixo Jaw, Mada, Pezhvak, Minerva, Blito" src="assets/work-dark.png" width="100%">
   </picture>
 </p>
 
@@ -54,6 +54,24 @@
     &nbsp;·&nbsp;<a href="https://github.com/shahinzam101/elrond-backend">elrond-backend</a>
     &nbsp;·&nbsp;<a href="https://github.com/shahinzam101/porto">porto</a>
   </sub>
+</p>
+
+### Case Studies (Private Code)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mada-showcase-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/mada-showcase-light.png">
+    <img alt="Mada Mobile App — Case Study and Screenshots" src="assets/mada-showcase-dark.png" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/salixo-card-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/salixo-card-light.png">
+    <img alt="Salixo Jaw — 3D Clinical Computer Vision Case Study" src="assets/salixo-card-dark.png" width="100%">
+  </picture>
 </p>
 
 ---
